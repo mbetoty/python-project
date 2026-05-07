@@ -41,7 +41,7 @@
    ```bash
    python -m venv venv
    ```
-2. **Активируйте виртуальное окружение:** 
+2. **Активируйте виртуальное окружение:**  
    Windows: venv\Scripts\activate  
    macOS/Linux: source venv/bin/activate  
 3. **Установите зависимости:**
