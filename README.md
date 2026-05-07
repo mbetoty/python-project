@@ -41,14 +41,14 @@
    ```bash
    python -m venv venv
    ```
-2. **Активируйте виртуальное окружение  
+2. **Активируйте виртуальное окружение:** 
    Windows: venv\Scripts\activate  
    macOS/Linux: source venv/bin/activate  
-3. **Установите зависимости
+3. **Установите зависимости:**
    ```bash
    pip install -r requirements.txt
    ```
-4. **Запустите демонстрацию
+4. **Запустите демонстрацию:**
    ```bash
    python main.py
    ```
